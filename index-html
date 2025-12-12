@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proposal</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #ffe6e6;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    #box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      width: 300px;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: bold;
+      color: #d1005d;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #yesBtn {
+      background: #ff4d79;
+      color: white;
+    }
+    #noBtn {
+      background: #999;
+      color: white;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <div id="box">
+    <h1><b>Hey Navya, will you be my girlfriend?</b></h1>
+    <button id="yesBtn" onclick="sayYes()">Yes</button>
+    <button id="noBtn" onmouseover="moveNo()">No</button>
+  </div>
+
+  <script>
+    function moveNo() {
+      const btn = document.getElementById('noBtn');
+      const x = Math.random() * window.innerWidth - 100;
+      const y = Math.random() * window.innerHeight - 50;
+      btn.style.position = 'absolute';
+      btn.style.left = x + 'px';
+      btn.style.top = y + 'px';
+    }
+
+    function sayYes() {
+      document.body.innerHTML = "<h1 style='color:#d1005d; font-size:40px;'>Good girl ❤️</h1>";
+    }
+  </script>
+</body>
+</html>
